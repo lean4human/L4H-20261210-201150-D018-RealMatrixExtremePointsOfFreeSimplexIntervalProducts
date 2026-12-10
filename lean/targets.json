@@ -9,5 +9,37 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-201150-D018-RealMatrixExtremePointsOfFreeSimplexIntervalProducts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does there exist a real free simplex $D_S$, a finite level $n\\ge 1$, and a tuple $(X,Y)\\in (D_S\\times D_C)(n)$ that is matrix extreme but fails Arveson extremality in the real graded product $D_S\\times D_C$?",
+          "title": "Real matrix extreme points of a free simplex times the matrix interval",
+          "value": "A positive answer would distinguish matrix extremality from Arveson extremality over the reals for the Cartesian product of a free simplex and a matrix interval."
+        },
+        "zh": {
+          "statement": "是否存在实自由单纯形 $D_S$、有限层 $n\\ge 1$ 及矩阵元组 $(X,Y)\\in (D_S\\times D_C)(n)$，使得该元组是实分层乘积 $D_S\\times D_C$ 的矩阵极点，却不是其 Arveson 极点？",
+          "title": "自由单纯形与矩阵区间乘积的实矩阵极点",
+          "value": "若存在这样的元组，就能在实自由单纯形与矩阵区间的笛卡尔积中区分矩阵极端性和 Arveson 极端性。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Andreas Bluhm",
+          "Eric Evert",
+          "Igor Klep",
+          "Victor Magron",
+          "Ion Nechita"
+        ],
+        "locator": "§4.2, p. 26, last sentence of the second paragraph of discussion after Theorem 4.13.",
+        "path": "README.md",
+        "prior_credit": "Bluhm, Evert, Klep, Magron and Nechita establish the real level-two result in Theorem 4.9. Theorem 4.13 gives complex level-two examples and shows that their standard real embeddings fail matrix extremality.",
+        "revision": "8051627657944d19b8692a7df80734b1bc6c8580",
+        "sha256": "53080e6893b5c8675e87e1e697bc7c7bc5e45bcc292c1353866d29ce7531298a"
+      },
+      "state": "preparing",
+      "target_digest": "ac31403888f4487f9f5511c24120b6efbf964b2bb0efe692c4dbf6df4da168af"
+    }
+  }
 }
