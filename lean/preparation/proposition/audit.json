@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The target covers positive g and positive finite matrix sizes. The scalar inequalities are closed and permit equality.",
+      "clause": "real-free-simplex",
+      "conclusion": "For a feasible matrix tuple and any unit vector v, the vector with entries vᵀX_jv is scalar feasible. The scalar bound therefore bounds the norm of each symmetric coordinate at every level. The converse follows by taking level one.",
+      "definitions": "Column j contains the diagonal entries of the real defining matrix S_j in a common basis. Definition 2.4 permits every defining tuple for a free simplex to be put into this form.",
+      "dependencies": "Definition 2.4 on page 8 gives the monic pencil and the definition of a free simplex. Lemma 4.14 on page 26 uses the same indexed diagonal entries.",
+      "hypotheses": "The pencil is monic. Lean requires one finite nonnegative bound for the absolute value of every coordinate of every scalar solution to its g + 1 inequalities.",
+      "nonvacuity": "For g = 1, the two rows 1 and −1 give the scalar interval [−1,1], with 1 as a bound and zero as a feasible point.",
+      "quantifiers": "The target ranges over every positive integer g and every real array with g + 1 rows and g columns. The bound applies to all feasible scalar vectors and all coordinates.",
+      "scope_and_credit": "The real free simplex is the variable first factor in the authors’ question on page 26. The second factor is the fixed matrix interval.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The inequalities allow saturated pencil rows and interval eigenvalues at either endpoint at any positive level.",
+      "clause": "levelwise-product",
+      "conclusion": "Symmetry, all simplex row inequalities and both interval inequalities together give precisely membership in the Cartesian-product level.",
+      "definitions": "Option (Fin g) indexes simplex coordinates by some j and the interval coordinate by none. The simultaneous diagonal pencil gives one n-by-n block for each row.",
+      "dependencies": "Definition 2.4 and the product paragraph on page 8 fix the levels. Lemmas 4.14 and 4.16 identify the diagonal blocks and the interval pencil.",
+      "hypotheses": "The positive semidefiniteness of I−Y and I+Y gives the two interval bounds. The remaining inequalities are the blocks I−∑_j s_{ℓj}X_j of the diagonal pencil.",
+      "nonvacuity": "The zero tuple belongs at every positive level of every admissible product because each pencil block at zero is an identity matrix.",
+      "quantifiers": "At each positive size n, every tuple coordinate is a real symmetric matrix and each row of the defining pencil imposes a semidefinite inequality at that size.",
+      "scope_and_credit": "The product on page 26 is Cartesian. All coordinates of both factors have the same real field and matrix size.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The definition includes one-term decompositions. Surjectivity forces d_i ≤ n, and the condition d_i > 0 keeps the terms at positive levels.",
+      "clause": "proper-decompositions",
+      "conclusion": "Together these conditions specify precisely the proper matrix convex decompositions tested in the definition of matrix extremality.",
+      "definitions": "V_i is a real matrix sending the original n-dimensional space to the term space of dimension d_i. The mulVec function applies this map to vectors.",
+      "dependencies": "Definition 2.1 and equation (8) on pages 6–7 give normalization and reconstruction. Definition 3.2 on page 16 supplies surjectivity.",
+      "hypotheses": "Each term lies in its product level, each V_i is surjective, the sum of V_iᵀV_i is the identity and the reconstruction equation holds in every coordinate.",
+      "nonvacuity": "Every member admits a one-term decomposition using the member itself and the identity as the compression map.",
+      "quantifiers": "For a point at level n, the definition quantifies over all finite positive term counts, all individual positive term sizes, all term tuples and all real compression maps.",
+      "scope_and_credit": "The original proper decomposition is specialized to the real field throughout. Transpose is the adjoint on this field.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A one-term identity decomposition gives U equal to the identity. A proper term at a smaller positive level would violate the required equality.",
+      "clause": "matrix-extremality",
+      "conclusion": "Each term has level n and agrees coordinatewise with the conjugation of the original tuple by the orthogonal map for that term.",
+      "definitions": "The identity products UᵀU and UUᵀ characterize a real orthogonal isomorphism between the two typed spaces of equal dimension.",
+      "dependencies": "Definition 3.3 on page 16 requires the same size and unitary equivalence per term. Section 2.1 on page 6 specifies simultaneous conjugation.",
+      "hypotheses": "Each level equality and orthogonal equivalence is required under membership, surjectivity, normalization and reconstruction for a proper decomposition.",
+      "nonvacuity": "In the product of two intervals with g = 1, the scalar point (1,1) is matrix extreme. All proper terms at n = 1 are scalar, and each positive weight forces the term to share both endpoints.",
+      "quantifiers": "Every proper decomposition is tested. For each term, the same orthogonal witness U for that term must conjugate every coordinate.",
+      "scope_and_credit": "The authors’ question uses matrix extremality of the whole real tuple. The conjugation acts on both factors with the same orthogonal map.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The condition includes m = 1 and all greater finite sizes. Adding zero rows would leave an empty off-diagonal block and impose a vacuous condition.",
+      "clause": "arveson-extremality",
+      "conclusion": "Arveson extremality requires every upper-right block to vanish. Its negation means an admissible real dilation has a nonzero entry in one of those blocks.",
+      "definitions": "Fin.castAdd selects the first n rows or columns. Fin.natAdd selects the last m columns. Symmetry from membership supplies the transpose in the lower-left block.",
+      "dependencies": "Definition 3.4 on page 16 gives the dilation and off-diagonal condition. Definition 2.4 fixes symmetry at every level over the real field.",
+      "hypotheses": "The dilation must belong to the same graded product at its larger real level and have the original coordinate in each upper-left block.",
+      "nonvacuity": "Adding an all-zero tuple by direct sum with any admissible point produces an admissible dilation because its pencil blocks split as direct sums.",
+      "quantifiers": "Every positive added size m and every real dilation at level n+m are tested. Vanishing quantifies over all coordinates and all entries of the upper-right block.",
+      "scope_and_credit": "The authors apply Arveson extremality in the real product on page 26. Both extremality properties in the target refer to the same tuple.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All positive finite levels are in scope. Scalar product vertices are Arveson extreme. Theorem 4.9(2) covers real level two and the question allows all larger sizes.",
+      "clause": "existence-and-direction",
+      "conclusion": "A witness must satisfy matrix extremality and fail Arveson extremality. A disproof would exclude such witnesses at every admissible simplex and positive finite level.",
+      "definitions": "The bounded diagonal pencil specifies D_S. The level predicate fixes D_C and supplies the common graded domain for both extremality predicates.",
+      "dependencies": "Section 4.2 on page 26 poses the open question after Theorem 4.13. Definitions 2.4 and 3.2–3.4 supply the notions used in the statement.",
+      "hypotheses": "Both dimension conditions, boundedness and membership in the real product level must hold for the candidate tuple.",
+      "nonvacuity": "The admissible simplex class and product levels are inhabited by the interval pencil and the zero tuple. A witness must also meet the two extremality obligations.",
+      "quantifiers": "The question is existential in the real defining pencil, the positive dimension g, the positive finite level n and the common tuple at that level.",
+      "scope_and_credit": "Bluhm, Evert, Klep, Magron and Nechita pose the real-field question directly. Theorem 4.13 treats complex examples and rules out matrix extremality for their standard real embeddings.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ffbfa7d232b20d77e2260de13759e7905a390b8e95f6031b8e0aba94cf4e6645",
+  "repository": "lean4human/L4H-20261210-201150-D018-RealMatrixExtremePointsOfFreeSimplexIntervalProducts",
+  "reviewer_operation": "site-review-E8SCezP5UqyLQGHv1XM5jPzsychc-9mDtZFGZstbgCk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The question on page 26 follows the complex construction and the result about its standard real embedding. The manuscript and Lean preserve its variable real free simplex, fixed matrix interval, common positive size and tuple, proper matrix convex decompositions, real dilations and existential polarity. The six clauses account for these obligations. The scalar boundedness test is equivalent to all-level boundedness by unit-vector compression. The question is independent of the proposed numerical values elsewhere in the paper.",
+  "source_digest": "53080e6893b5c8675e87e1e697bc7c7bc5e45bcc292c1353866d29ce7531298a",
+  "target_id": "proposition"
+}
