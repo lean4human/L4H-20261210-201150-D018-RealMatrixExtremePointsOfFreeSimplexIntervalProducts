@@ -24,6 +24,30 @@
           "value": "若存在这样的元组，就能在实自由单纯形与矩阵区间的笛卡尔积中区分矩阵极端性和 Arveson 极端性。"
         }
       },
+      "review": {
+        "boundary_cases": "The target includes scalar and two-dimensional levels. Remark 3.6 and Lemma 4.4(1) give Arveson extremality at scalar product vertices. Theorem 4.9(2) gives the real level-two restriction.",
+        "correspondence": {
+          "conclusion": "The same real tuple is matrix extreme in its graded product and admits a real dilation in that product with a nonzero off-diagonal block.",
+          "correspondence": "Scalar boundedness gives the all-level bound by unit-vector compression. Diagonal pencil blocks and two interval inequalities give membership. Real transposes and finite block indices encode the extremality tests.",
+          "definitions": "The free simplex is a bounded monic simultaneously diagonal pencil of size g + 1. The other factor is the matrix interval. Definitions 3.2–3.4 specify the proper decomposition and the two extremality tests.",
+          "hypotheses": "The simplex dimension and matrix level are positive, every coordinate is real symmetric, and the tuple satisfies the simplex and interval semidefinite inequalities.",
+          "reviewer": "site-review-E8SCezP5UqyLQGHv1XM5jPzsychc-9mDtZFGZstbgCk",
+          "scope": "The existential statement ranges over the class of real free simplices and all positive finite levels. Theorems 4.9 and 4.13 give nearby partial results.",
+          "source_statement": "The final sentence of the second discussion paragraph after Theorem 4.13 asks whether any real matrix extreme point of the product fails Arveson extremality."
+        },
+        "dependencies": "Target.lean imports Mathlib and defines its own level and extremality predicates. The paper references supply the definitions and the scope of the open question.",
+        "domains": "All matrix tuples, compression maps, orthogonal conjugations and dilating tuples are real. Every level used in the definitions has positive finite size.",
+        "evidence": {
+          "audit_sha256": "c301579fd7b170ddacfee55434f7cc06d6bed5b8d8fa550f50976a8e5f02c3e6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ffbfa7d232b20d77e2260de13759e7905a390b8e95f6031b8e0aba94cf4e6645"
+        },
+        "nonvacuity": "For g = 1 with pencil rows 1 and −1, the zero tuple belongs to the product at every positive level. Every member has an identity decomposition and a dilation obtained by appending zero blocks.",
+        "preparer": "site-publication-8051627657944d19b8692a7df80734b1bc6c8580",
+        "reviewer": "site-review-E8SCezP5UqyLQGHv1XM5jPzsychc-9mDtZFGZstbgCk",
+        "source_sha256": "53080e6893b5c8675e87e1e697bc7c7bc5e45bcc292c1353866d29ce7531298a",
+        "target_digest": "ac31403888f4487f9f5511c24120b6efbf964b2bb0efe692c4dbf6df4da168af"
+      },
       "source": {
         "authors": [
           "Andreas Bluhm",
@@ -38,7 +62,7 @@
         "revision": "8051627657944d19b8692a7df80734b1bc6c8580",
         "sha256": "53080e6893b5c8675e87e1e697bc7c7bc5e45bcc292c1353866d29ce7531298a"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ac31403888f4487f9f5511c24120b6efbf964b2bb0efe692c4dbf6df4da168af"
     }
   }
